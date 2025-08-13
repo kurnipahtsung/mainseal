@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Password Check</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 50px;
+    }
+    .container {
+        display: inline-block;
+        padding: 20px;
+        border: 2px solid #ccc;
+        border-radius: 10px;
+        background-color: #f9f9f9;
+    }
+    img {
+        max-width: 250px;
+        height: auto;
+        margin-bottom: 20px;
+    }
+    input {
+        display: block;
+        margin: 10px auto;
+        padding: 8px;
+        width: 150px;
+        font-size: 16px;
+        text-align: center;
+    }
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+
+<h2>Enter the final password to proceed</h2>
+
+<div class="container">
+    <img src="https://live.staticflickr.com/4094/4778868007_ebdedcf1e3_n.jpg" alt="Seal Image">
+    
+    <input type="password" id="passwordBox" placeholder="Password">
+    
+    <button onclick="checkPassword()">Confirm</button>
+</div>
+
+<script>
+function checkPassword() {
+    const answer = document.getElementById("passwordBox").value.trim().toLowerCase();
+    
+    if (answer === "mathem") {
+        window.location.href = "https://i.imgflip.com/a2zho2.jpg";
+    } else {
+        alert("the seal is unbroken");
+    }
+}
+</script>
+
+</body>
+</html>
